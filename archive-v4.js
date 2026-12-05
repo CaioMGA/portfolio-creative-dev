@@ -4,6 +4,12 @@
 // Escolhidos pelo dono em 2026-11-24 a partir de archive/all-projects.md. Clientes: data = entrega (último commit).
 window.ARCHIVE = [
   // 2026
+  { d: '2026-12', k: 'jogo', u: 'https://cards.caiomga.workers.dev/',
+    pt: ['Mesa de Cartas', 'Portal de jogos de cartas. O primeiro é o Leilão do Novilhão: lances às escondidas por lotes de gado, com IA, vários modos, baralhos e salas online.'],
+    en: ['Mesa de Cartas', 'A card-game portal. The first game is a cattle auction of hidden bids for lots of steers, with AI rivals, several modes, deck styles and online rooms.'] },
+  { d: '2026-12', k: 'jogo', u: 'https://dice.caiomga.workers.dev/',
+    pt: ['Mesa de Dados', 'Coletânea de jogos de dados para celular: Cee-Lo, Ship-Captain-Crew e Knucklebones, com rolagem automática e salas online por código ou QR.'],
+    en: ['Mesa de Dados', 'A mobile collection of dice games: Cee-Lo, Ship-Captain-Crew and Knucklebones, with auto-roll and online rooms joined by code or QR.'] },
   { d: '2026-11', k: 'jogo', u: 'https://redline-racing.caiomga.workers.dev/',
     pt: ['Redline', 'Corrida com cartas em 3D: a marcha decide quantas cartas você joga e o calor do motor cobra o preço. Replay com gráficos, pódio e tutorial.'],
     en: ['Redline', '3D card-driven racing: your gear sets how many cards you play and engine heat makes you pay. Replays with charts, podium and tutorial.'] },
