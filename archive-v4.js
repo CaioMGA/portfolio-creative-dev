@@ -1,9 +1,15 @@
 // Arquivo da v4: todos os projetos, do mais recente ao mais antigo (a home mostra só os destaques).
 // Cada item: d = data (AAAA-MM, AAAA ou '' para contínuo), k = tipo (jogo, puzzle, web, ferramenta, musica, escrita),
-// from = início de um período (opcional, AAAA-MM; d é o fim), c = cliente (opcional), u = link (opcional, https), pt/en = [título, descrição].
+// wip = em progresso (mostra o selo no lugar da data), from = início de um período (opcional, AAAA-MM; d é o fim), c = cliente (opcional), u = link (opcional, https), pt/en = [título, descrição].
 // Escolhidos pelo dono em 2026-11-24 a partir de archive/all-projects.md. Clientes: data = entrega (último commit).
 window.ARCHIVE = [
   // 2026
+  { d: '2026-12', wip: 1, k: 'jogo', u: 'https://cosmic-slide.caiomga.workers.dev/',
+    pt: ['Cosmic Slide', 'Puzzle 3D no espaço: você desliza até bater em algo, então cada movimento precisa de um ponto de parada.'],
+    en: ['Cosmic Slide', 'A 3D puzzle in space: you slide until you hit something, so every move needs a place to stop.'] },
+  { d: '2026-12', wip: 1, k: 'jogo',
+    pt: ['Projeto Compostela', 'Puzzle-diorama em three.js: a peregrina Luce não pula, então cada fase se resolve girando a câmera e deslizando dimensões do cenário. Tem editor de fases próprio.'],
+    en: ['Projeto Compostela', 'A three.js diorama puzzle: the pilgrim Luce can\'t jump, so each level is solved by turning the camera and sliding dimensions of the set. Comes with its own level editor.'] },
   { d: '2026-12', k: 'jogo', u: 'https://cards.caiomga.workers.dev/',
     pt: ['Leilão do Novilhão', 'Jogo de cartas de leilão de gado: lances às escondidas por lotes de novilhos, com IA, vários modos, baralhos e salas online. É o primeiro jogo do portal Mesa de Cartas.'],
     en: ['Leilão do Novilhão', 'A cattle-auction card game: hidden bids for lots of steers, with AI rivals, several modes, deck styles and online rooms. The first game of the Mesa de Cartas portal.'] },
@@ -37,9 +43,6 @@ window.ARCHIVE = [
   { d: '2026-10', k: 'web', u: 'https://clocks.brchad.com',
     pt: ['Web Clocks', 'Relógios em canvas que se embutem em qualquer site, sucessores dos Caio\'s Clocks.'],
     en: ['Web Clocks', 'Canvas clocks you can embed in any site, successors to Caio\'s Clocks.'] },
-  { d: '2026-10', k: 'jogo',
-    pt: ['Luce', 'Puzzle-diorama em Godot: a peregrina Luce não pula, então cada fase se resolve girando a câmera e mexendo no cenário.'],
-    en: ['Luce', 'A diorama puzzle in Godot: the pilgrim Luce can\'t jump, so each level is solved by turning the camera and moving the set.'] },
   { d: '2026-10', k: 'web', u: 'https://tshs.pages.dev/',
     pt: ['The Stained Hanes Show 24/7', 'Site que imita uma emissora de TV: um canal passa a série em loop e quem sintoniza vê o mesmo segundo que todo mundo.'],
     en: ['The Stained Hanes Show 24/7', 'A site that behaves like a TV station: one channel loops the show and everyone tuning in sees the same second.'] },

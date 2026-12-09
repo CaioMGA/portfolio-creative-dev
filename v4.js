@@ -125,7 +125,7 @@
           li.style.setProperty('--i', k);
           var meta = document.createElement('span'); meta.className = 'mono';
           var span = p.from ? when(p.from, p.from.slice(0, 4) !== p.d.slice(0, 4)) + ' – ' : '';
-          meta.textContent = span + when(p.d, g.y === 'antes') + ' · ' + t('arqKind')[p.k];
+          meta.textContent = p.wip ? t('arqWip') + ' · ' + t('arqKind')[p.k] : span + when(p.d, g.y === 'antes') + ' · ' + t('arqKind')[p.k];
           var h4 = document.createElement('h4');
           if (p.u && p.u.indexOf('https://') === 0) {
             var a = document.createElement('a'); a.href = p.u; a.target = '_blank'; a.rel = 'noopener noreferrer';
