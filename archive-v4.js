@@ -4,7 +4,7 @@
 // Escolhidos pelo dono em 2026-11-24 a partir de archive/all-projects.md. Clientes: data = entrega (último commit).
 window.ARCHIVE = [
   // 2026
-  { d: '2026-12', wip: 1, k: 'jogo',
+  { d: '2026-12', k: 'jogo', u: 'https://caiomga.itch.io/waller-waller-king-puzzle-room',
     pt: ['Waller Waller & the King\'s Puzzle Room', 'Puzzle 3D kaizo-light em WebGL, criado em 72 horas para a Nexa Mini Jams: numa sala só, você explora o cenário e puxa alavancas que mudam a sala para abrir caminho até a estrela.'],
     en: ['Waller Waller & the King\'s Puzzle Room', 'A kaizo-light 3D puzzle game in WebGL, made in 72 hours for the Nexa Mini Jams: in a single room, you explore the set and pull levers that reshape the room to open a path to the star.'] },
   { d: '2026-12', wip: 1, k: 'jogo', u: 'https://cosmic-slide.caiomga.workers.dev/',
