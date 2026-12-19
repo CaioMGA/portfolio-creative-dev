@@ -5,8 +5,8 @@
 window.ARCHIVE = [
   // 2026
   { d: '2026-12', wip: 1, k: 'jogo',
-    pt: ['Waller Waller & the King\'s Puzzle Room', 'Plataforma 3D kaizo-light em WebGL, criado em 72 horas para a Nexa Mini Jams: uma sala só, cheia de pulos precisos, e cada poder novo (pulo duplo, planar, escalar, empurrar caixas, hyper-dash) abre outro caminho até a estrela.'],
-    en: ['Waller Waller & the King\'s Puzzle Room', 'A kaizo-light 3D platformer in WebGL, made in 72 hours for the Nexa Mini Jams: a single room full of precise jumps, where every new power (double jump, glide, climb, crate pushing, hyper-dash) opens another path to the star.'] },
+    pt: ['Waller Waller & the King\'s Puzzle Room', 'Puzzle 3D kaizo-light em WebGL, criado em 72 horas para a Nexa Mini Jams: numa sala só, você explora o cenário e puxa alavancas que mudam a sala para abrir caminho até a estrela.'],
+    en: ['Waller Waller & the King\'s Puzzle Room', 'A kaizo-light 3D puzzle game in WebGL, made in 72 hours for the Nexa Mini Jams: in a single room, you explore the set and pull levers that reshape the room to open a path to the star.'] },
   { d: '2026-12', wip: 1, k: 'jogo', u: 'https://cosmic-slide.caiomga.workers.dev/',
     pt: ['Cosmic Slide', 'Puzzle 3D no espaço: você desliza até bater em algo, então cada movimento precisa de um ponto de parada.'],
     en: ['Cosmic Slide', 'A 3D puzzle in space: you slide until you hit something, so every move needs a place to stop.'] },
