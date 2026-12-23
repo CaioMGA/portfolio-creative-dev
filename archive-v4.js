@@ -4,6 +4,9 @@
 // Escolhidos pelo dono em 2026-11-24 a partir de archive/all-projects.md. Clientes: data = entrega (último commit).
 window.ARCHIVE = [
   // 2026
+  { d: '2026-12', k: 'jogo', u: 'https://coisinha.caiomga.workers.dev/',
+    pt: ['Só mais uma coisinha', 'Jogo casual 3D de montar sites: pegue as peças na caixa de brinquedos, empilhe na ordem que o cliente pediu e entregue antes que ele desista e o aluguel vença. Para celular, em 3 idiomas.'],
+    en: ['Just one more thing', 'A casual 3D game about building websites: grab pieces from the toy box, stack them the way the client asked and deliver before they walk out and the rent is due. Made for phones, in 3 languages.'] },
   { d: '2026-12', k: 'jogo', u: 'https://caiomga.itch.io/waller-waller-king-puzzle-room',
     pt: ['Waller Waller & the King\'s Puzzle Room', 'Puzzle 3D kaizo-light em WebGL, criado em 72 horas para a Nexa Mini Jams: numa sala só, você explora o cenário e puxa alavancas que mudam a sala para abrir caminho até a estrela.'],
     en: ['Waller Waller & the King\'s Puzzle Room', 'A kaizo-light 3D puzzle game in WebGL, made in 72 hours for the Nexa Mini Jams: in a single room, you explore the set and pull levers that reshape the room to open a path to the star.'] },
