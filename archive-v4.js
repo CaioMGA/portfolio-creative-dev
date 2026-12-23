@@ -4,6 +4,9 @@
 // Escolhidos pelo dono em 2026-11-24 a partir de archive/all-projects.md. Clientes: data = entrega (último commit).
 window.ARCHIVE = [
   // 2026
+  { d: '2026-12', k: 'jogo', u: 'https://xmas-tidy-up.caiomga.workers.dev/',
+    pt: ['Santa\'s Shop Tidy Up', 'Jogo 3D relaxante de Natal: os elfos derrubaram o saco de presentes e soterraram a loja. Você cava, separa os brinquedos nas caixas, resgata os ajudantes e carrega o trenó, sem relógio. Para computador e celular, em 3 idiomas.'],
+    en: ['Santa\'s Shop Tidy Up', 'A relaxing 3D Christmas game: the elves knocked over the present sack and buried the shop. Dig, sort the toys into their boxes, rescue your helpers and load the sleigh, with no clock. For desktop and phones, in 3 languages.'] },
   { d: '2026-12', k: 'jogo', u: 'https://coisinha.caiomga.workers.dev/',
     pt: ['Só mais uma coisinha', 'Jogo casual 3D de montar sites: pegue as peças na caixa de brinquedos, empilhe na ordem que o cliente pediu e entregue antes que ele desista e o aluguel vença. Para celular, em 3 idiomas.'],
     en: ['Just one more thing', 'A casual 3D game about building websites: grab pieces from the toy box, stack them the way the client asked and deliver before they walk out and the rent is due. Made for phones, in 3 languages.'] },
