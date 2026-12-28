@@ -4,6 +4,12 @@
 // Escolhidos pelo dono em 2026-11-24 a partir de archive/all-projects.md. Clientes: data = entrega (último commit).
 window.ARCHIVE = [
   // 2026
+  { d: '2026-12', k: 'jogo', u: 'https://training.caiomga.workers.dev/',
+    pt: ['Training World', 'Jogo de treinamento white label em SCORM: um mapa de ilhas e trilhas com histórias, leituras, medalhas e 8 minigames, de quiz a combate. Uma planilha define o conteúdo e as regras, então dá para criar um treinamento novo sem mexer no código.'],
+    en: ['Training World', 'A white-label SCORM training game: a map of islands and trails with stories, readings, medals and 8 minigames, from quiz to combat. A spreadsheet sets the content and the rules, so a new course needs no code changes.'] },
+  { d: '2026-12', k: 'ferramenta', u: 'https://scorm.caiomga.workers.dev/',
+    pt: ['Mini LMS', 'Plataforma enxuta para publicar jogos SCORM 1.2 e 2004: cada jogo ganha um link, o aluno entra com nome e e-mail e continua de onde parou em qualquer aparelho. Tem relatórios de conclusão, notas e fases, com exportação em CSV. Roda em Cloudflare Workers com banco D1.'],
+    en: ['Mini LMS', 'A lean platform for publishing SCORM 1.2 and 2004 games: each game gets its own link, learners sign in with a name and e-mail and pick up where they left off on any device. Includes completion, score and phase reports with CSV export. Runs on Cloudflare Workers with a D1 database.'] },
   { d: '2026-12', wip: 1, k: 'jogo', u: 'https://autorama.caiomga.workers.dev/',
     pt: ['Autorama', 'Corrida de autorama em 3D para celular, só com o acelerador: não há freio, e quem entra rápido demais na curva voa da pista. São 8 carrinhos com aceleração, velocidade e peso diferentes, em 5 circuitos com pontes e loopings.'],
     en: ['Autorama', 'A 3D slot car racer for phones, played with nothing but the throttle: there is no brake, and taking a corner too fast sends you flying off the track. 8 cars with their own acceleration, top speed and weight, on 5 circuits with bridges and loops.'] },
