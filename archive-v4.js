@@ -4,6 +4,12 @@
 // Escolhidos pelo dono em 2026-11-24 a partir de archive/all-projects.md. Clientes: data = entrega (último commit).
 window.ARCHIVE = [
   // 2026
+  { d: '2026-12', wip: 1, k: 'jogo', u: 'https://autorama.caiomga.workers.dev/',
+    pt: ['Autorama', 'Corrida de autorama em 3D para celular, só com o acelerador: não há freio, e quem entra rápido demais na curva voa da pista. São 8 carrinhos com aceleração, velocidade e peso diferentes, em 5 circuitos com pontes e loopings.'],
+    en: ['Autorama', 'A 3D slot car racer for phones, played with nothing but the throttle: there is no brake, and taking a corner too fast sends you flying off the track. 8 cars with their own acceleration, top speed and weight, on 5 circuits with bridges and loops.'] },
+  { d: '2026-12', wip: 1, k: 'jogo', u: 'https://macacobola.caiomga.workers.dev/',
+    pt: ['Macaco Bola', 'Jogo 3D no estilo Super Monkey Ball: você inclina o cenário, não a bola, para levá-la até a chegada. Tem física própria, controle por mouse, teclado ou gamepad e editor de fases.'],
+    en: ['Macaco Bola', 'A 3D game in the style of Super Monkey Ball: you tilt the stage, not the ball, to roll it to the goal. Custom physics, mouse, keyboard or gamepad controls, and a built-in stage editor.'] },
   { d: '2026-12', k: 'jogo', u: 'https://xmas-tidy-up.caiomga.workers.dev/',
     pt: ['Santa\'s Shop Tidy Up', 'Jogo 3D relaxante de Natal: os elfos derrubaram o saco de presentes e soterraram a loja. Você cava, separa os brinquedos nas caixas, resgata os ajudantes e carrega o trenó, sem relógio. Dá para jogar sozinho ou em multiplayer online com até 8 pessoas e chat de voz. Para computador e celular, em 3 idiomas.'],
     en: ['Santa\'s Shop Tidy Up', 'A relaxing 3D Christmas game: the elves knocked over the present sack and buried the shop. Dig, sort the toys into their boxes, rescue your helpers and load the sleigh, with no clock. Play solo or in online multiplayer for up to 8 people, with voice chat. For desktop and phones, in 3 languages.'] },
