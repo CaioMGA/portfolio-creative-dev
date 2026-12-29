@@ -4,6 +4,9 @@
 // Escolhidos pelo dono em 2026-11-24 a partir de archive/all-projects.md. Clientes: data = entrega (último commit).
 window.ARCHIVE = [
   // 2026
+  { d: '2026-12', k: 'jogo', u: 'https://scorm.caiomga.workers.dev/c/os-3-reis-magos',
+    pt: ['Os 3 Reis Magos e a Estrela de Belém', 'Jogo em SCORM que acompanha Melquior, Gaspar e Baltasar do Oriente até Belém: 5 ilhas e 20 fases com 8 tipos de minigame, de quiz a combate, e histórias ilustradas como um livro infantil. No caminho, separa o que está na Bíblia do que é tradição.'],
+    en: ['The Three Wise Men and the Star of Bethlehem', 'A SCORM game that follows Melchior, Caspar and Balthazar from the East to Bethlehem: 5 islands and 20 stages with 8 kinds of minigame, from quiz to combat, and stories illustrated like a children\'s book. Along the way, it tells what is in the Bible from what is tradition. In Portuguese.'] },
   { d: '2026-12', k: 'jogo', u: 'https://training.caiomga.workers.dev/',
     pt: ['Training World', 'Jogo de treinamento white label em SCORM: um mapa de ilhas e trilhas com histórias, leituras, medalhas e 8 minigames, de quiz a combate. Uma planilha define o conteúdo e as regras, então dá para criar um treinamento novo sem mexer no código.'],
     en: ['Training World', 'A white-label SCORM training game: a map of islands and trails with stories, readings, medals and 8 minigames, from quiz to combat. A spreadsheet sets the content and the rules, so a new course needs no code changes.'] },
