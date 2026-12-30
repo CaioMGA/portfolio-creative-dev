@@ -4,6 +4,21 @@
 // Escolhidos pelo dono em 2026-11-24 a partir de archive/all-projects.md. Clientes: data = entrega (último commit).
 window.ARCHIVE = [
   // 2026
+  { d: '2026-12', k: 'jogo', u: 'https://scorm.caiomga.workers.dev/c/sim-chef',
+    pt: ['Sim, Chef!', 'Jogo de treinamento em SCORM sobre higiene de alimentos para escolas de culinária: de ajudante a chef, você passa por 9 restaurantes e 27 fases, com minigames próprios de organizar a geladeira e etiquetar alimentos. Visual de quadrinhos em linha clara.'],
+    en: ['Sim, Chef!', 'A SCORM training game about food hygiene for cooking schools: rise from kitchen helper to chef across 9 restaurants and 27 stages, with custom minigames for organizing the fridge and labeling food. Drawn in a clear-line comic style. In Portuguese.'] },
+  { d: '2026-12', k: 'jogo', u: 'https://scorm.caiomga.workers.dev/c/estados-do-brasil',
+    pt: ['Estados do Brasil', 'Jogo de História do Brasil em SCORM para o Ensino Médio: um álbum de recortes com 8 páginas em ordem cronológica e 40 fases conta como os estados se formaram, e você cola cada um no mapa. Todo erro mostra a resposta certa e o porquê.'],
+    en: ['Estados do Brasil', 'A SCORM game about Brazilian history for high school students: a scrapbook with 8 chronological pages and 40 stages tells how the states took shape, and you paste each one onto the map. Every mistake shows the right answer and the reason behind it. In Portuguese.'] },
+  { d: '2026-12', k: 'jogo', u: 'https://scorm.caiomga.workers.dev/c/lavagem-de-dinheiro',
+    pt: ['Prevenção e Combate à Lavagem de Dinheiro!', 'Jogo de treinamento em SCORM com cara de film noir: o Detetive Breu persegue três chefões da máfia, um para cada etapa da lavagem de dinheiro (colocação, ocultação e integração). Tudo em preto e branco, com cor só nas pistas.'],
+    en: ['Prevenção e Combate à Lavagem de Dinheiro!', 'A film noir SCORM training game about preventing money laundering: Detective Breu hunts three mob bosses, one for each stage of the crime (placement, layering and integration). All in black and white, with color only on the clues. In Portuguese.'] },
+  { d: '2026-12', k: 'jogo', u: 'https://scorm.caiomga.workers.dev/c/os-tres-porquinhos',
+    pt: ['Os Três Porquinhos', 'Livro digital interativo para crianças de 5 a 8 anos: a capa animada abre 15 páginas ilustradas, cada uma com uma brincadeira, até o lobo sair voando pela chaminé. Funciona direto no navegador ou como pacote SCORM.'],
+    en: ['The Three Little Pigs', 'An interactive picture book for children aged 5 to 8: an animated cover opens onto 15 illustrated pages, each with something to play with, until the wolf rockets out of the chimney. Runs straight in the browser or as a SCORM package. In Portuguese.'] },
+  { d: '2026-12', wip: 1, k: 'jogo',
+    pt: ['O Caso das 14h47', 'Jogo de treinamento em SCORM sobre prevenção de quedas no trabalho: uma investigação em 6 trilhas, com histórias ilustradas, leituras e minigames, para descobrir o que causou um acidente.'],
+    en: ['O Caso das 14h47', 'A SCORM training game about preventing falls at work: an investigation across 6 trails, with illustrated stories, readings and minigames, to find out what caused an accident. In Portuguese.'] },
   { d: '2026-12', k: 'jogo', u: 'https://scorm.caiomga.workers.dev/c/os-3-reis-magos',
     pt: ['Os 3 Reis Magos e a Estrela de Belém', 'Jogo em SCORM que acompanha Melquior, Gaspar e Baltasar do Oriente até Belém: 5 ilhas e 20 fases com 8 tipos de minigame, de quiz a combate, e histórias ilustradas como um livro infantil. No caminho, separa o que está na Bíblia do que é tradição.'],
     en: ['The Three Wise Men and the Star of Bethlehem', 'A SCORM game that follows Melchior, Caspar and Balthazar from the East to Bethlehem: 5 islands and 20 stages with 8 kinds of minigame, from quiz to combat, and stories illustrated like a children\'s book. Along the way, it tells what is in the Bible from what is tradition. In Portuguese.'] },
