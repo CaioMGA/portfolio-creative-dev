@@ -4,6 +4,9 @@
 // Escolhidos pelo dono em 2026-11-24 a partir de archive/all-projects.md. Clientes: data = entrega (último commit).
 window.ARCHIVE = [
   // 2026
+  { d: '2026-12', k: 'jogo', u: 'https://drill.caiomga.workers.dev/',
+    pt: ['Fundo do Poço', 'Corrida 3D para celular até o fundo de um poço: até 4 jogadores cavam para os lados e para baixo em meio a tetrominós que caem. Dá para treinar sozinho, contra um bot ou online, em salas por link ou código, com 26 personagens e pódio no final.'],
+    en: ['Fundo do Poço', 'A 3D race for phones to the bottom of a well: up to 4 players drill sideways and down through falling tetrominoes. Practice alone, against a bot or race online in rooms joined by link or code, with 26 characters and a podium at the end.'] },
   { d: '2026-12', k: 'jogo', u: 'https://scorm.caiomga.workers.dev/c/sim-chef',
     pt: ['Sim, Chef!', 'Jogo de treinamento em SCORM sobre higiene de alimentos para escolas de culinária: de ajudante a chef, você passa por 9 restaurantes e 27 fases, com minigames próprios de organizar a geladeira e etiquetar alimentos. Visual de quadrinhos em linha clara.'],
     en: ['Sim, Chef!', 'A SCORM training game about food hygiene for cooking schools: rise from kitchen helper to chef across 9 restaurants and 27 stages, with custom minigames for organizing the fridge and labeling food. Drawn in a clear-line comic style. In Portuguese.'] },
